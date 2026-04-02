@@ -1,0 +1,14 @@
+torch
+transformers
+datasets
+scikit-learn
+matplotlib
+torch
+transformers==4.36.2
+tokenizers==0.15.2
+datasets==2.18.0
+scikit-learn
+matplotlib
+pandas
+numpy
+tqdm

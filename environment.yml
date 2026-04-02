@@ -1,0 +1,15 @@
+name: peft_adapters
+channels:
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+      - torch
+      - transformers
+      - datasets
+      - scikit-learn
+      - matplotlib
+      - pandas
+      - numpy
+      - tqdm
